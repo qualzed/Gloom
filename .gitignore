@@ -3,9 +3,11 @@
 /main.build/
 /main.dist/
 /main.onefile-build/
+/crasher/
 /.venv/
 /history/
 venv.txt
 test.py
 buffer.txt
 main.exe
+.env

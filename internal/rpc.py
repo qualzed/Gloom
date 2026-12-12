@@ -1,7 +1,12 @@
 from pypresence import Presence
 import os, time
 
-client_id = "1559828113758887968"
+def returnKey():
+    with open("internal/.env", 'r') as env:
+        return str(env.read())
+
+client_id = returnKey()
+
 RPC = Presence(client_id)
 try:
     RPC.connect()
